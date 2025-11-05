@@ -1,0 +1,112 @@
+.service-providing{
+    background-color: #F1F1FF !important;
+    border-radius: 10px;
+    padding: 120px 0px;
+}
+
+.four-section{
+    display: flex
+    ;
+        align-items: flex-start;
+        gap: 30px;
+        position: relative;
+        height: 100%;
+}
+
+.four-section .counter{
+    background: #615EFC;
+    border-radius: 10px;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    color: #fff;
+}
+.four-section .stars .single{
+    height: 24px;
+    width: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #00B67A;
+}
+.four-section .stars i{
+    color: #fff;
+}
+.four-section .stars-icons{
+    display: flex;
+    gap: 2px;
+    margin-bottom: 10px;
+}
+
+.service-providing h2{
+    font-size: 55px;
+    font-weight: 600;
+    color: #111032;
+}
+.short-services{
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(97, 94, 252, 0.2);
+    padding: 10px 0px;
+}
+.short-services p{
+    margin: 0;
+    margin-left: 20px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #111032;
+}
+
+.button-number {
+    display: flex;
+    justify-content: start;  /* Center items horizontally */
+    gap: 54px;
+    margin-top: 45px;
+    align-items: center; /* Ensure vertical alignment of items */
+  }
+.button-number .phone{
+    display: flex;
+    gap: 12px;
+  }
+.button-number .phone .info a{
+    font-size: 23px;
+    color: #615EFC;
+  }
+.button-number .phone .info span{
+    font-size: 16px;
+    color: #615EFC;
+  }
+  
+  .button-number button {
+    background-color: #615EFC;
+    padding: 13px 26px;
+    font-size: 15px;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    white-space: nowrap; /* Prevent wrapping */
+    min-width: 180px; /* Fixed button width */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0; /* Prevent shrinking */
+    flex-grow: 0; /* Prevent growing */
+    text-align: center;
+  }
+  
+  .button-number .emergency {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #615EFC;
+    gap: 8px;
+  }
+  
+  .button-number .emergency .phone-icon {
+    font-size: 20px;  /* Adjust phone icon size */
+  }
+  
+  /* Optional: Hover effect for button */
+  .button-number button:hover {
+    background-color: #4e4ab5;
+  }
+  

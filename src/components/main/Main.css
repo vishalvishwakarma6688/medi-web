@@ -1,0 +1,76 @@
+.main-banner-img{
+    background-image: url(../../assets/banner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    padding: 120px 0px;
+}
+
+.main-banner-img .content .form-box{
+    padding: 65px 45px;
+    border: 1px solid rgba(97, 94, 252, 0.2);
+    border-radius: 10px;
+    background: #fff;
+    margin: auto;
+    margin-top: 60px;
+    width: 1068px;
+}
+.main-banner-img .content .form-box form button{
+    background-color: #615EFC;
+    padding: 13px 26px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+}
+.main-banner-img .content .search-input{
+    position: relative;
+}
+.main-banner-img .content .search-input input{
+    height: 50px;
+    border-radius: 33px;
+    border: 1px solid rgba(97, 94, 252, 0.2);
+    width: 362px;
+    padding-left: 45px;
+    outline: none;
+}
+.main-banner-img .content .search-input i{
+    position: absolute;
+    top: 50%;
+    font-weight: 600;
+    transform: translateY(-50%);
+    color: #615EFC;
+    left: 20px;
+}
+
+.main-banner-img .content h1{
+    font-size: 55px;
+    font-weight: 500;
+}
+
+.main-banner-img .content p{
+    font-size: 22px;
+    font-weight: 500;
+    color: #615EFC;
+}
+
+.main-banner-img .small-boxes .box-elements p{
+    font-size: 16px;
+    color: #111032;
+}
+.main-banner-img .small-boxes .box-elements{
+    margin-top: 40px;
+}
+.main-banner-img .small-boxes .box-elements .boxes{
+    text-align: center;
+    padding: 20px 10px 20px 10px;
+    background: #fff;
+    border-radius: 10px;
+    border: 1px solid rgba(97, 94, 252, 0.2);
+}
+.main-banner-img .small-boxes .box-elements .boxes .icons{
+    margin-bottom: 20px;
+}
+.main-banner-img .small-boxes .box-elements span{
+    font-size: 12px;
+}

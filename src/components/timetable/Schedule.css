@@ -1,0 +1,55 @@
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-collapse: separate; /* This is necessary for border-spacing to work */
+  border-spacing: 8px; /* Adjust the value to set spacing between cells */
+  }
+  .schedule-table-parent{
+    padding: 120px 0px;
+  }
+  .schedule-table-parent h2{
+    font-size: 55px;
+    font-weight: 600;
+    color: #111032;
+    margin-bottom: 60px;
+  }
+  .schedule-table th, .schedule-table td {
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .schedule-table thead th {
+    border-radius: 9px;
+    padding: 25px 0px;
+    font-weight: normal;
+  }
+  
+  .schedule-table td {
+    font-size: 14px;
+  }
+  
+  .appointment {
+    background-color: #615EFC;
+    color: white;
+    padding: 32px 10px!important;
+    border-radius: 8px;
+    font-weight: normal;
+  }
+  
+  .schedule-table td,
+  .schedule-table th {
+    min-width: 150px;
+    vertical-align: middle;
+  }
+  
+  .schedule-table td:not(:first-child):not(:last-child) {
+    cursor: pointer;
+  }
+  
+  .schedule-table td,
+  .schedule-table th {
+    text-align: center;
+  }
+  

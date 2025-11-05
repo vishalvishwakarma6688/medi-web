@@ -1,0 +1,40 @@
+/* Custom Carousel Container */
+.custom-carousel-container {
+    padding: 120px 0px;
+    width: 1310px; /* Set the width of the carousel to 80% of the parent container or desired width */
+    overflow: hidden; /* Hide overflow to make sure images don't overflow */
+    position: relative; /* To position items correctly */
+    margin: 0 auto; /* Center the carousel */
+}
+
+/* Custom Track (the element that moves) */
+.custom-carousel-track {
+    display: flex;
+    animation: scroll 20s linear infinite;
+    width: 100%; /* Increase the width of the track to fit all the items and duplicate items */
+}
+
+/* Custom Carousel Item Style */
+.custom-carousel-item {
+    flex: 0 0 auto;
+    width: 20%; /* Keep each item at 20% of the track width */
+    height: 100%;
+    padding: 5px;
+}
+
+/* Custom Image Styling */
+.custom-img-fluid {
+    width: 190px; /* Ensure images fill the item container */
+    height: 100%;
+    object-fit: contain; /* Ensure the images are well-sized */
+}
+
+/* Infinite Scroll Animation */
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-100%); /* Move the track left by 100% of its width */
+    }
+}

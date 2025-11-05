@@ -1,0 +1,33 @@
+.counter-section {
+    padding-bottom: 120px;
+}
+
+.counter-section .single-counter {
+    position: relative;
+}
+
+/* Add the line for all except the last single-counter */
+.counter-section .row > .col-md-3:not(:last-child) .single-counter::before {
+    position: absolute;
+    content: "";
+    right: 0px;
+    height: 100%;
+    top: 0;
+    width: 1px;
+    background: rgba(97, 94, 252, 0.2);
+    z-index: 11;
+}
+
+/* Ensure no line is added to the last element */
+.counter-section .row > .col-md-3:last-child .single-counter::before {
+    display: none;
+}
+
+
+.counter-section .counter-count{
+    font-size: 48px; /* Adjust size as needed */
+    color: transparent; /* Make the fill transparent */
+    -webkit-text-stroke: 2px #615efc; /* Set the outline color and width */
+    text-stroke: 2px #000; /* For other browsers that support text-stroke */
+    font-weight: bold; /* Optional for thicker strokes */
+}

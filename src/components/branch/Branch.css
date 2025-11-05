@@ -1,0 +1,44 @@
+.branch-item {
+    margin: 20px;  /* Adjust the padding value to increase the gap */
+}
+
+.branches{
+    background-color: #F1F1FF;
+    padding: 120px 0px;
+}
+
+.branch-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.branch-header .second-side ul{
+    display: flex !important;
+    list-style: none;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+.branch-header .second-side ul li button{
+    padding: 9px 26px;
+    border-radius: 33px;
+    border: 1px solid rgba(97, 94, 252, 0.2) !important;
+    border-color: rgba(97, 94, 252, 0.2);
+}
+.branch-header .second-side ul li button.active{
+    background: #615EFC;
+    color: #FFFFFF;
+}
+
+.branch-header .title-branch{
+    border-radius: 30px;
+    padding: 5px 16px;
+    color: #615EFC;
+    margin-bottom: 21px;
+    display: block;
+    max-width: max-content;
+    border: 1px solid rgba(97, 94, 252, 0.2);
+}
+.branch-header h2{
+   font-size: 48px;
+}

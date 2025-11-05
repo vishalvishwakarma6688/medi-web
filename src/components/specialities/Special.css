@@ -1,0 +1,33 @@
+.main-services{
+    position: relative;
+    z-index: 1;
+    padding: 120px 0px;
+}
+.main-services h2{
+    font-size: 55px;
+    font-weight: 600;
+    color: #111032;
+    margin-bottom: 60px;
+}
+.grid-parent{
+    display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  gap: 20px; /* Space between grid items */
+  padding: 20px; /* Add some padding to the container */
+}
+
+.grid-parent .service-card{
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+.grid-parent .special-card{
+    margin-top: 30px;
+}
+.main-services .side-image{
+    position: absolute;
+    left: 60px;
+    top: 40px;
+    z-index: -1;
+}
+

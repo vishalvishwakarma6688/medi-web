@@ -1,0 +1,105 @@
+.footer {
+    background-color: #111032;
+    padding: 80px 0px;
+}
+
+.subscribe-area {
+    position: relative;
+}
+
+.subscribe-area input {
+    height: 56px;
+    width: 418px;
+    border-radius: 100px;
+    border: 1px solid rgba(97, 94, 252, 0.2);
+    color: #fff;
+    outline: none;
+    padding-left: 20px;
+    background-color: transparent;
+}
+
+.subscribe-area button {
+    position: absolute;
+    right: 3px;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 14px 26px;
+    background: #615EFC;
+    color: #fff;
+    display: flex;
+    outline: none;
+    align-items: center;
+    border: none;
+    gap: 5px;
+    border-radius: 50px;
+}
+
+.heading-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 35px;
+}
+
+.footer-links .title {
+    color: #fff;
+    font-size: 20px;
+    position: relative;
+    max-width: max-content;
+}
+
+.footer-links .title::after {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    content: "";
+    background: #fff;
+    width: 100%;
+    height: 1px;
+}
+
+.footer-links {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 201px;
+    padding-top: 50px;
+    border-top: 1px solid #201F57;
+}
+.footer-links .single .location {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+.footer-links .single .body {
+    padding-top: 25px;
+}
+.footer-links .single .body ul li{
+    list-style: none;
+}
+.footer-links .single .body ul{
+    padding-left: 0px;
+}
+.footer-links .single .body a{
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    margin-bottom: 20px;
+    transition: 0.3s;
+    font-weight: 400;
+}
+.footer-links .single .body a:hover{
+    color: #615EFC;
+}
+.footer-links .single:nth-child(1) {
+    flex-basis: 202px;
+}
+.footer-links .single:nth-child(2) {
+    flex-basis: 119px;
+}
+.footer-links .single:nth-child(3) {
+    flex-basis: 142px;
+}
+.footer-links .single:nth-child(4) {
+    flex-basis: 213px;
+}

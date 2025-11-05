@@ -1,0 +1,111 @@
+/* Correct import paths for slick-carousel styles */
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+body, html{
+  position: relative;
+  /* overflow: hidden !important; */
+  overflow-x: hidden !important;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  /* border: 1px solid red; */
+}
+
+.container{
+  width: 1310px;
+  margin: 0px auto;
+}
+
+@media only screen and (min-width: 330px) and (max-width: 576px) {
+  .container{
+    width: 100%;
+  }
+  .right-nav{
+    display: none !important;
+  }
+  .hamburger{
+    position: absolute;
+    top: 35px;
+    right: 20px;
+    display: block !important;
+    z-index: 1111;
+  }
+  .sub-nav-down{
+    display: none !important;
+  }
+  .form-box{
+    width: 100% !important;
+  }
+  .form-box form{
+    flex-direction: column;
+  }
+  .grid-parent {
+    grid-template-columns: repeat(1, 1fr) !important;
+}
+.custom-carousel-container{
+  width: 100% !important;
+}
+.footer-links{
+  flex-direction: column;
+  gap: 20px !important;
+}
+.heading-footer{
+  flex-direction: column;
+}
+.branch-header{
+  flex-direction: column;
+}
+.branch-header .second-side ul{
+  flex-direction: column;
+}
+.four-section{
+  flex-direction: column;
+  width: 100%;
+}
+.four-section .big-image{
+  width: 100%;
+}
+.four-section .big-image img{
+  width: 100%;
+}
+.small-image{
+  width: 100%;
+}
+.main-services .side-image{
+  left: 0px !important;
+  width: 100%;
+}
+.button-number{
+  flex-direction: column;
+}
+.subscribe-area input{
+  width: 350px !important;
+}
+.side-image img{
+  width: 100%;
+}
+.main-banner-img .content h1{
+  font-size: 32px !important;
+  font-weight: 600;
+}
+.small-boxes{
+  flex-direction: column !important;
+}
+.main-services h2{
+  font-size: 42px !important;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+.service-providing h2{
+  font-size: 35px !important;
+  margin-top: 30px;
+}
+.schedule-table-parent h2{
+  font-size: 45px !important;
+}
+}
